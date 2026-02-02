@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTINF:-1 group-title="央视频道",CCTV1
+http://43.251.226.89:8080/play/1.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV10
+http://43.251.226.89:8080/play/11.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV11
+http://58.57.40.22:9901/tsfile/live/1011_1.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV12
+http://58.57.40.22:9901/tsfile/live/1012_1.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV13
+http://58.57.40.22:9901/tsfile/live/1013_1.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV14
+http://43.251.226.89:8080/play/15.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV15
+http://43.251.226.89:8080/play/16.m3u8
+#EXTINF:-1 group-title="音乐频道",CCTV15
+http://222.134.245.16:9901/tsfile/live/0015_1.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV16
+http://69.30.246.194/live/cctv16.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV17
+http://58.57.40.22:9901/tsfile/live/0019_1.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV2
+http://43.251.226.89:8080/play/2.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV3
+http://43.251.226.89:8080/play/3.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV4
+http://58.57.40.22:9901/tsfile/live/1003_1.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV5
+http://43.251.226.89:8080/play/5.m3u8
+#EXTINF:-1 group-title="体育频道",CCTV5
+https://ldcctvwbcdks.v.kcdnvip.com/ldcctvwbcd/cdrmldcctv5plus_1/index.m3u8?b=200-2100
+#EXTINF:-1 group-title="央视频道",CCTV5+
+http://43.251.226.89:8080/play/6.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV6
+http://43.251.226.89:8080/play/7.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV7
+http://43.251.226.89:8080/play/8.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV8
+http://58.57.40.22:9901/tsfile/live/1008_1.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV9
+http://58.57.40.22:9901/tsfile/live/1009_1.m3u8
